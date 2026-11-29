@@ -5,7 +5,7 @@ import unittest
 from unittest.mock import patch
 from urllib.error import HTTPError
 
-from sync_keyper_releases import Release, register_release
+from sync_keyper_releases import MAX_ATTEMPTS, Release, register_release
 
 
 class Response(io.BytesIO):
@@ -36,10 +36,10 @@ class RegistrationTests(unittest.TestCase):
     @patch('sync_keyper_releases.time.sleep')
     @patch('sync_keyper_releases.urllib.request.urlopen')
     def test_persistent_firewall_rejection_fails_publication(self, urlopen, sleep):
-        urlopen.side_effect = [self.blocked(), self.blocked(), self.blocked()]
+        urlopen.side_effect = [self.blocked() for _ in range(MAX_ATTEMPTS)]
         with self.assertRaisesRegex(RuntimeError, 'HTTP 403'):
             register_release('https://keyper.example/api/releases', 'test-token', self.release)
-        self.assertEqual(urlopen.call_count, 3)
+        self.assertEqual(urlopen.call_count, MAX_ATTEMPTS)
 
     @patch('sync_keyper_releases.urllib.request.urlopen')
     def test_registration_conflict_is_not_retried(self, urlopen):
