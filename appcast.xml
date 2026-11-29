@@ -3,29 +3,49 @@
     <channel>
         <title>ExtraDock</title>
         <item>
-            <title>5.2.8-beta.4</title>
+            <title>5.2.8-beta.5</title>
             <sparkle:channel>beta</sparkle:channel>
-            <pubDate>Fri, 27 Nov 2026 21:51:27 +0200</pubDate>
-            <sparkle:version>111</sparkle:version>
-            <sparkle:shortVersionString>5.2.8-beta.4</sparkle:shortVersionString>
+            <pubDate>Sun, 29 Nov 2026 17:03:21 +0200</pubDate>
+            <sparkle:version>112</sparkle:version>
+            <sparkle:shortVersionString>5.2.8-beta.5</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:fullReleaseNotesLink>
                 https://appitstudio.github.io/extra-dock5-updates/release-notes.html</sparkle:fullReleaseNotesLink>
             <description><![CDATA[
-        <h2>ExtraDock 5.2.8 Beta 4 - Minimize into ExtraDock on macOS 27! 🪟🖥️</h2>
+        <h2>ExtraDock 5.2.8 Beta 5 - Folders on Hover, Shortcuts &amp; Docks That Fit! 📂⚡</h2>
+
+        <h3>🆕 New In Beta 5</h3>
+        <ul>
+            <li><strong>Open folders on hover:</strong> Turn on Settings › Behavior › Folders › Open folders on hover, rest the pointer on a folder in your dock and its contents appear beside it. Move away and they close, click inside to keep them open. Typing stays in the app you're using until you click!</li>
+            <li><strong>Shortcut widget:</strong> Put a shortcut from Apple's Shortcuts app on your dock. Pick it in the widget's settings, click the tile and it runs in the background without opening Shortcuts!</li>
+            <li><strong>Docks that fit:</strong> A dock that is longer than its screen edge, for example after you switch from an external display to your laptop, now shrinks its icons to fit instead of running off the screen!</li>
+            <li><strong>Docks step aside in Mission Control:</strong> Docks at the top of the screen no longer cover the desktops bar in Mission Control. You can turn this off in Settings › Behavior › Mission Control!</li>
+            <li><strong>Folder Stack:</strong> Drag folders inside a Folder Stack to reorder them, and a stack's custom name now shows in the Manager and when you hover it!</li>
+        </ul>
+
+        <h3>🛠️ Fixed In Beta 5</h3>
+        <ul>
+            <li><strong>Tiled windows stay tiled:</strong> With Reserve Dock Space on, a window you tile with macOS no longer ends up under the dock!</li>
+            <li><strong>Bluetooth Battery widget:</strong> One device takes one cell instead of two, and the widget keeps its width across launches!</li>
+            <li><strong>Hidden apps' windows:</strong> For an app you hid, previews and the right-click window list no longer show windows you already closed!</li>
+            <li><strong>Manager in Light mode:</strong> The dock name at the top of the Manager is readable in Light mode!</li>
+            <li><strong>AI app approvals:</strong> If an approval request expired or you declined it, trying again asks you again, and Allow Once now lasts five minutes from your click!</li>
+            <li><strong>Clearer license window:</strong> The window shown when your license doesn't cover this version explains it plainly, with clear buttons and support links!</li>
+        </ul>
+
+        <h3>🧪 What To Test In Beta 5</h3>
+        <ul>
+            <li>Turn on Open folders on hover. Rest on a folder: it opens. Move into it: it stays. Move to the desktop or another icon: it closes. Type in another app while it's open: your typing stays there. Click inside: arrow keys and Space work and it stays open.</li>
+            <li>Add a Shortcut widget, pick a shortcut and click the tile: the shortcut runs.</li>
+            <li>Move a long dock from an external display to your laptop screen: it fits the edge.</li>
+            <li>Open Mission Control with a dock at the top: the desktops bar shows, and the dock is back when you leave.</li>
+            <li>Tile a window with macOS while Reserve Dock Space is on: it stays out from under the dock.</li>
+        </ul>
 
         <h3>🛠️ Fixed In Beta 4</h3>
         <ul>
             <li><strong>Back on macOS 27:</strong> Minimize windows into ExtraDock works on macOS 27 again, and its switch is no longer disabled. Beta 3 had turned it off there!</li>
             <li><strong>Only one animation on every Mac:</strong> On Macs where the macOS setting "Minimize windows into application icon" was off, the macOS animation could still play under the effect. While Minimize windows into ExtraDock is on, ExtraDock now turns that macOS setting on as well, and puts your own choice back when you turn the option off or quit ExtraDock!</li>
-        </ul>
-
-        <h3>🧪 What To Test In Beta 4</h3>
-        <ul>
-            <li>On macOS 27, the Minimize windows into ExtraDock switch can be turned on, and a minimized window shows only the ExtraDock effect, on each display.</li>
-            <li>On macOS 26 with "Minimize windows into application icon" off in System Settings › Desktop &amp; Dock, the same: only the ExtraDock effect plays.</li>
-            <li>After you turn the option off or quit ExtraDock, "Minimize windows into application icon" is back to what you had before.</li>
-            <li>Known limit: windows of apps that have no Dock icon still use the macOS animation.</li>
         </ul>
 
         <h3>🛠️ Fixed In Beta 2</h3>
@@ -51,7 +71,7 @@
         <h3>📦 Also includes everything in 5.2.7</h3>
             ]]></description>
 
-            <enclosure url="https://github.com/AppitStudio/extra-dock5-updates/releases/download/v5.2.8-beta.4/ExtraDock.dmg" length="53272062" type="application/octet-stream" sparkle:edSignature="G5Lw1QOEgg54IMa9tt168rrvZG4+MDIgVo8dMO+QqBMjCC4KhEcX2dZrL1KVJKoLZs4EyeNK5XRfsJtJvk/0Bg=="/>
+            <enclosure url="https://github.com/AppitStudio/extra-dock5-updates/releases/download/v5.2.8-beta.5/ExtraDock.dmg" length="53826813" type="application/octet-stream" sparkle:edSignature="92tMbQCiU1lh5ejITKsnhng+RKIaYf9ux1IHzRa4pKfMpKqPrmQxTa47oSG7KyxWqhbKbBeDnOf/jvvHkAC4Bw=="/>
         </item>
         <item>
             <title>5.2.7</title>
