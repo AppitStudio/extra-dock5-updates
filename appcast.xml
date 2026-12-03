@@ -3,50 +3,55 @@
     <channel>
         <title>ExtraDock</title>
         <item>
-            <title>5.2.8-beta.6</title>
+            <title>5.2.8-beta.7</title>
             <sparkle:channel>beta</sparkle:channel>
-            <pubDate>Wed, 02 Dec 2026 14:26:26 +0200</pubDate>
-            <sparkle:version>113</sparkle:version>
-            <sparkle:shortVersionString>5.2.8-beta.6</sparkle:shortVersionString>
+            <pubDate>Thu, 03 Dec 2026 23:18:23 +0200</pubDate>
+            <sparkle:version>115</sparkle:version>
+            <sparkle:shortVersionString>5.2.8-beta.7</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:fullReleaseNotesLink>
                 https://appitstudio.github.io/extra-dock5-updates/release-notes.html</sparkle:fullReleaseNotesLink>
             <description><![CDATA[
-                <h2>ExtraDock 5.2.8 Beta 6 - Touch Mode, AI Usage on Icons &amp; New Window Effects! 👆✨</h2>
+                        <h2>ExtraDock 5.2.8 Beta 7 - Softer Indicators &amp; Kapoof Teamwork! 🎨✨</h2>
 
-                <h3>🆕 New In Beta 6</h3>
-                <ul>
-                    <li><strong>Touch Mode:</strong> Using ExtraDock on a touch screen? Turn on Touch Mode for 36 pt icons, no magnification and taps that work anywhere in an icon's slot. Tap a running app to see its windows, touch and hold for its menu, and tap the screen edge to bring back an auto-hidden dock!</li>
-                    <li><strong>AI usage on app icons (Appit Pro):</strong> Claude, ChatGPT/Codex and Cursor can show how much of your plan you have used and when it resets, right on their dock icons. Turn it on in Settings › Behavior › AI Usage!</li>
-                    <li><strong>Running indicator styles:</strong> Pick a Dot, Line, Glow or no indicator for running apps, and give the frontmost app its own style!</li>
-                    <li><strong>Subfolders menu:</strong> Right-click a folder in your dock and choose Subfolders to jump into any folder inside it!</li>
-                    <li><strong>Ice Shatter and Paper Burn:</strong> Two new window effects to pick from!</li>
-                    <li><strong>Bluetooth Battery widget:</strong> A new Compact size, an option to show it only when a battery is low, and a narrower Icon only look!</li>
-                    <li><strong>App Switcher:</strong> Restore a minimized window straight from its card, and minimized windows now show their picture!</li>
-                </ul>
+                        <h3>✨ Improved In Beta 7</h3>
+                        <ul>
+                            <li><strong>Easier-to-see running indicators:</strong> Glow is a soft halo in the indicator's own color, and Automatic Dots and Lines get a faint halo that keeps them visible on light and dark docks. On a solid dock, Automatic matches the dock's own brightness!</li>
+                            <li><strong>Works alongside Kapoof:</strong> When Kapoof runs the window effects you picked there, ExtraDock steps aside for those effects, and the minimize effect settings link to Kapoof for more animations!</li>
+                            <li><strong>Clearer sign-in:</strong> The Appit Services sign-in explains which email to use, and Cloud Shelf says plainly when it isn't available, pointing you to the File Shelf!</li>
+                        </ul>
 
-                <h3>🛠️ Fixed In Beta 6</h3>
-                <ul>
-                    <li><strong>Windows stop jumping:</strong> Docks set to auto-hide never reserve screen space, so maximized windows no longer jump up when the dock appears!</li>
-                    <li><strong>Smooth magnification:</strong> The dock no longer shakes as your pointer moves across icons!</li>
-                    <li><strong>Auto-hide:</strong> A dock no longer stays up over its empty magnification area after you move away!</li>
-                    <li><strong>Touch screens:</strong> A tap on a dock works even when the pointer is somewhere else!</li>
-                    <li><strong>Sign-in:</strong> Signing in to Appit Services no longer crashes ExtraDock!</li>
-                    <li><strong>Window pictures:</strong> One stray Screen Recording answer no longer wipes every window picture in the App Switcher!</li>
-                    <li><strong>Folder opener:</strong> The folder browser and "Clicking a folder" setting now name the app you chose to open folders with!</li>
-                </ul>
+                        <h3>🧪 What To Test In Beta 7</h3>
+                        <ul>
+                            <li>Try Dot, Line and Glow on a light dock, a dark dock and a white Solid dock in Dark mode: each is easy to see.</li>
+                            <li>With Kapoof running, minimize a window: only one effect plays.</li>
+                            <li>Open Settings › Appit Services: the sign-in text and Cloud Shelf message read clearly.</li>
+                        </ul>
 
-                <h3>🧪 What To Test In Beta 6</h3>
-                <ul>
-                    <li>On a touch screen, turn on Touch Mode: icons are 36 pt, no magnification, a tap on a running app shows its windows, touch and hold opens its menu, a tap at the screen edge shows an auto-hidden dock.</li>
-                    <li>With Appit Pro, turn on Settings › Behavior › AI Usage: Claude, ChatGPT and Cursor icons show usage and reset time.</li>
-                    <li>Try each running indicator style and a frontmost-app style.</li>
-                    <li>Maximize a window with an auto-hidden dock on that edge: the window doesn't move when the dock appears.</li>
-                    <li>Sweep the pointer across a magnified dock: no shaking.</li>
-                </ul>
+                        <h3>🆕 Also New In Beta 6</h3>
+                        <ul>
+                            <li><strong>Touch Mode:</strong> Using ExtraDock on a touch screen? Turn on Touch Mode for 36 pt icons, no magnification and taps that work anywhere in an icon's slot. Tap a running app to see its windows, touch and hold for its menu, and tap the screen edge to bring back an auto-hidden dock!</li>
+                            <li><strong>AI usage on app icons (Appit Pro):</strong> Claude, ChatGPT/Codex and Cursor can show how much of your plan you have used and when it resets, right on their dock icons. Turn it on in Settings › Behavior › AI Usage!</li>
+                            <li><strong>Running indicator styles:</strong> Pick a Dot, Line, Glow or no indicator for running apps, and give the frontmost app its own style!</li>
+                            <li><strong>Subfolders menu:</strong> Right-click a folder in your dock and choose Subfolders to jump into any folder inside it!</li>
+                            <li><strong>Ice Shatter and Paper Burn:</strong> Two new window effects to pick from!</li>
+                            <li><strong>Bluetooth Battery widget:</strong> A new Compact size, an option to show it only when a battery is low, and a narrower Icon only look!</li>
+                            <li><strong>App Switcher:</strong> Restore a minimized window straight from its card, and minimized windows now show their picture!</li>
+                        </ul>
+
+                        <h3>🛠️ Also Fixed In Beta 6</h3>
+                        <ul>
+                            <li><strong>Windows stop jumping:</strong> Docks set to auto-hide never reserve screen space, so maximized windows no longer jump up when the dock appears!</li>
+                            <li><strong>Smooth magnification:</strong> The dock no longer shakes as your pointer moves across icons!</li>
+                            <li><strong>Auto-hide:</strong> A dock no longer stays up over its empty magnification area after you move away!</li>
+                            <li><strong>Touch screens:</strong> A tap on a dock works even when the pointer is somewhere else!</li>
+                            <li><strong>Sign-in:</strong> Signing in to Appit Services no longer crashes ExtraDock!</li>
+                            <li><strong>Window pictures:</strong> One stray Screen Recording answer no longer wipes every window picture in the App Switcher!</li>
+                            <li><strong>Folder opener:</strong> The folder browser and "Clicking a folder" setting now name the app you chose to open folders with!</li>
+                        </ul>
             ]]></description>
 
-            <enclosure url="https://github.com/AppitStudio/extra-dock5-updates/releases/download/v5.2.8-beta.6/ExtraDock.dmg" length="54324352" type="application/octet-stream" sparkle:edSignature="iQ25F7rgivE6uHM0mI+qigH5TSCdYZUIXDciCy/ubtFabxXBbYSYALAmfbmLkcyQw8/dh2CFPLPNP7jjJ4FBDw=="/>
+            <enclosure url="https://github.com/AppitStudio/extra-dock5-updates/releases/download/v5.2.8-beta.7/ExtraDock.dmg" length="54354217" type="application/octet-stream" sparkle:edSignature="MO2EUSUcF/GtzYzpJzYJSchID7xCvNKvbHIVRPeztmCTLh88WCV4hgqLVpxoIT2fSZwgGtf4uSGwJCy01pfVBA=="/>
         </item>
         <item>
             <title>5.2.7</title>
