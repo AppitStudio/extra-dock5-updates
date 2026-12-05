@@ -3,120 +3,64 @@
     <channel>
         <title>ExtraDock</title>
         <item>
-            <title>5.2.8-beta.8</title>
-            <sparkle:channel>beta</sparkle:channel>
-            <pubDate>Fri, 04 Dec 2026 22:16:59 +0200</pubDate>
-            <sparkle:version>116</sparkle:version>
-            <sparkle:shortVersionString>5.2.8-beta.8</sparkle:shortVersionString>
+            <title>5.2.8</title>
+            <pubDate>Sat, 05 Dec 2026 21:36:24 +0200</pubDate>
+            <sparkle:version>117</sparkle:version>
+            <sparkle:shortVersionString>5.2.8</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:fullReleaseNotesLink>
                 https://appitstudio.github.io/extra-dock5-updates/release-notes.html</sparkle:fullReleaseNotesLink>
             <description><![CDATA[
-                                <h2>ExtraDock 5.2.8 Beta 8 - Close Effects Everywhere! 🎬</h2>
+                <h2>ExtraDock 5.2.8 - Window Effects, Touch Mode &amp; Folders on Hover! 🎬👆</h2>
 
-                                <h3>🛠️ Fixed In Beta 8</h3>
-                                <ul>
-                                    <li><strong>Close effects with the macOS Dock showing:</strong> While the macOS Dock was on screen, closing a window played no effect and minimize could start late. Both work now!</li>
-                                    <li><strong>Window effects stay on:</strong> If ExtraDock couldn't use its shared effects folder, it turned its window effects off and said it was waiting, even with no Kapoof installed. Now it waits only while Kapoof is running!</li>
-                                </ul>
+                <h3>✨ What's New</h3>
+                <ul>
+                    <li><strong>Minimize windows into ExtraDock (Beta):</strong> With Deep-hide native macOS Dock on, turn on Settings › Behavior › Window Effects › Minimize windows into ExtraDock, and a window you minimize flies straight into its app's icon on your dock instead of the hidden macOS Dock. Click the icon and it flies back out. It works on macOS 26 and 27, and only one animation plays!</li>
+                    <li><strong>Window effects (Beta):</strong> Pick how a window leaves the screen when you minimize it (Fly to Dock, Fade, Shatter, Explode or Black Hole) or close it (Window Effects › When a window closes). Ice Shatter and Paper Burn join the list, and close effects work with or without Deep-hide, even while the macOS Dock is showing!</li>
+                    <li><strong>Works alongside Kapoof:</strong> When Kapoof runs the window effects you picked there, ExtraDock steps aside so only one effect plays, and its own effects come back when you quit Kapoof. The minimize effect settings link to Kapoof for more animations!</li>
+                    <li><strong>Touch Mode:</strong> Using ExtraDock on a touch screen? Turn on Touch Mode for 36 pt icons, no magnification and taps that work anywhere in an icon's slot. Tap a running app to see its windows, touch and hold for its menu, and tap the screen edge to bring back an auto-hidden dock!</li>
+                    <li><strong>Running indicator styles:</strong> Pick a Dot, Line, Glow or no indicator for running apps, and give the frontmost app its own style. Glow is a soft halo in the indicator's own color, and Automatic Dots and Lines get a faint halo that keeps them easy to see on light and dark docks!</li>
+                    <li><strong>Open folders on hover:</strong> Turn on Settings › Behavior › Folders › Open folders on hover, rest the pointer on a folder in your dock and its contents appear beside it. Move away and they close, click inside to keep them open. Typing stays in the app you're using until you click!</li>
+                    <li><strong>Shortcut widget:</strong> Put a shortcut from Apple's Shortcuts app on your dock. Pick it in the widget's settings, click the tile and it runs in the background without opening Shortcuts!</li>
+                    <li><strong>Subfolders menu:</strong> Right-click a folder in your dock and choose Subfolders to jump into any folder inside it!</li>
+                    <li><strong>Change Window Icon…:</strong> With Show Windows Separately on, right-click a window item to give that one window its own icon!</li>
+                </ul>
 
-                                <h3>✨ Improved In Beta 8</h3>
-                                <ul>
-                                    <li><strong>Glow on light docks:</strong> The Glow running indicator is stronger and wider on a light dock, so it's easy to spot!</li>
-                                </ul>
+                <h3>🚀 Improvements</h3>
+                <ul>
+                    <li><strong>Docks that fit:</strong> A dock that is longer than its screen edge, for example after you switch from an external display to your laptop, now shrinks its icons to fit instead of running off the screen!</li>
+                    <li><strong>Docks step aside in Mission Control:</strong> Docks at the top of the screen no longer cover the desktops bar in Mission Control. You can turn this off in Settings › Behavior › Mission Control!</li>
+                    <li><strong>Docks on every desktop:</strong> Docks set to show on all desktops now appear reliably on every desktop, including new ones!</li>
+                    <li><strong>Click to another desktop:</strong> Clicking an app whose window is on another desktop takes you there!</li>
+                    <li><strong>Your Dock comes back when ExtraDock quits:</strong> Quitting ExtraDock puts the macOS Dock and its minimize animation back, and opening ExtraDock hides them again!</li>
+                    <li><strong>Folder Stack:</strong> Drag folders inside a Folder Stack to reorder them, and a stack's custom name now shows in the Manager and when you hover it!</li>
+                    <li><strong>Bluetooth Battery widget:</strong> A new Compact size, an option to show it only when a battery is low and a narrower Icon only look. One device now takes one cell, and the widget keeps its width across launches!</li>
+                    <li><strong>Clear about Screen Recording:</strong> Window effects show a picture of the window, which needs Screen Recording. ExtraDock tells you before you turn an effect on, so the macOS permission prompt never comes as a surprise. You can also use the effects without window pictures!</li>
+                    <li><strong>Clearer sign-in:</strong> The Appit Services sign-in explains which email to use, and Cloud Shelf says plainly when it isn't available, pointing you to the File Shelf!</li>
+                    <li><strong>Clearer license window:</strong> The window shown when your license doesn't cover this version explains it plainly, with clear buttons and support links!</li>
+                </ul>
 
-                                <h3>🧪 What To Test In Beta 8</h3>
-                                <ul>
-                                    <li>With the macOS Dock showing, turn on a close effect and close a window: the effect plays. Minimize a window: the effect starts right away.</li>
-                                    <li>With Kapoof running and the same effect on in Kapoof, only one effect plays; quit Kapoof and ExtraDock's effect comes back on its own.</li>
-                                    <li>Try Glow on a light dock: easy to see.</li>
-                                </ul>
+                <h3>🐛 Bug Fixes</h3>
+                <ul>
+                    <li><strong>Windows stop jumping:</strong> Docks set to auto-hide never reserve screen space, so maximized windows no longer jump up when the dock appears!</li>
+                    <li><strong>Tiled windows stay tiled:</strong> With Reserve Dock Space on, a window you tile with macOS no longer ends up under the dock!</li>
+                    <li><strong>Smooth magnification:</strong> The dock no longer shakes as your pointer moves across icons!</li>
+                    <li><strong>Auto-hide:</strong> A dock no longer stays up over its empty magnification area after you move away!</li>
+                    <li><strong>Touch screens:</strong> A tap on a dock works even when the pointer is somewhere else!</li>
+                    <li><strong>Sign-in:</strong> Signing in to Appit Services no longer crashes ExtraDock!</li>
+                    <li><strong>Hidden apps' windows:</strong> For an app you hid, previews and the right-click window list no longer show windows you already closed!</li>
+                    <li><strong>Manager in Light mode:</strong> The dock name at the top of the Manager is readable in Light mode!</li>
+                    <li><strong>AI app approvals:</strong> If an approval request expired or you declined it, trying again asks you again, and Allow Once now lasts five minutes from your click!</li>
+                    <li><strong>Folder opener:</strong> The folder browser and the "Clicking a folder" setting now name the app you chose to open folders with!</li>
+                </ul>
 
-                                                        <h3>✨ Also Improved In Beta 7</h3>
-                                <ul>
-                                    <li><strong>Easier-to-see running indicators:</strong> Glow is a soft halo in the indicator's own color, and Automatic Dots and Lines get a faint halo that keeps them visible on light and dark docks. On a solid dock, Automatic matches the dock's own brightness!</li>
-                                    <li><strong>Works alongside Kapoof:</strong> When Kapoof runs the window effects you picked there, ExtraDock steps aside for those effects, and the minimize effect settings link to Kapoof for more animations!</li>
-                                    <li><strong>Clearer sign-in:</strong> The Appit Services sign-in explains which email to use, and Cloud Shelf says plainly when it isn't available, pointing you to the File Shelf!</li>
-                                </ul>
+                <h3>🚀 What's Next?</h3>
+                <p>We're always working on making ExtraDock more powerful and intuitive! More features and improvements are on the way based on your feedback!</p>
 
-                                <h3>🆕 Also New In Beta 6</h3>
-                                <ul>
-                                    <li><strong>Touch Mode:</strong> Using ExtraDock on a touch screen? Turn on Touch Mode for 36 pt icons, no magnification and taps that work anywhere in an icon's slot. Tap a running app to see its windows, touch and hold for its menu, and tap the screen edge to bring back an auto-hidden dock!</li>
-                                    <li><strong>AI usage on app icons (Appit Pro):</strong> Claude, ChatGPT/Codex and Cursor can show how much of your plan you have used and when it resets, right on their dock icons. Turn it on in Settings › Behavior › AI Usage!</li>
-                                    <li><strong>Running indicator styles:</strong> Pick a Dot, Line, Glow or no indicator for running apps, and give the frontmost app its own style!</li>
-                                    <li><strong>Subfolders menu:</strong> Right-click a folder in your dock and choose Subfolders to jump into any folder inside it!</li>
-                                    <li><strong>Ice Shatter and Paper Burn:</strong> Two new window effects to pick from!</li>
-                                    <li><strong>Bluetooth Battery widget:</strong> A new Compact size, an option to show it only when a battery is low, and a narrower Icon only look!</li>
-                                    <li><strong>App Switcher:</strong> Restore a minimized window straight from its card, and minimized windows now show their picture!</li>
-                                </ul>
-
-                                <h3>🛠️ Also Fixed In Beta 6</h3>
-                                <ul>
-                                    <li><strong>Windows stop jumping:</strong> Docks set to auto-hide never reserve screen space, so maximized windows no longer jump up when the dock appears!</li>
-                                    <li><strong>Smooth magnification:</strong> The dock no longer shakes as your pointer moves across icons!</li>
-                                    <li><strong>Auto-hide:</strong> A dock no longer stays up over its empty magnification area after you move away!</li>
-                                    <li><strong>Touch screens:</strong> A tap on a dock works even when the pointer is somewhere else!</li>
-                                    <li><strong>Sign-in:</strong> Signing in to Appit Services no longer crashes ExtraDock!</li>
-                                    <li><strong>Window pictures:</strong> One stray Screen Recording answer no longer wipes every window picture in the App Switcher!</li>
-                                    <li><strong>Folder opener:</strong> The folder browser and "Clicking a folder" setting now name the app you chose to open folders with!</li>
-                                </ul>
-
+                <p style="margin-top: 20px;"><em>Thank you for being part of the ExtraDock community! Your feedback drives every improvement we make.</em></p>
             ]]></description>
 
-            <enclosure url="https://github.com/AppitStudio/extra-dock5-updates/releases/download/v5.2.8-beta.8/ExtraDock.dmg" length="54371741" type="application/octet-stream" sparkle:edSignature="m4WIz/kZ3xtUaAHp1T63HibZrWESegqBOzSfUlGOvdyg8sw2xAOMV0Er3Kq9+IxVlz+dML6xOQ92MLJDzEucDw=="/>
-        </item>
-        <item>
-            <title>5.2.7</title>
-            <pubDate>Thu, 26 Nov 2026 11:54:02 +0200</pubDate>
-            <sparkle:version>107</sparkle:version>
-            <sparkle:shortVersionString>5.2.7</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <sparkle:fullReleaseNotesLink>
-                https://appitstudio.github.io/extra-dock5-updates/release-notes.html</sparkle:fullReleaseNotesLink>
-            <description><![CDATA[
-        <h2>ExtraDock 5.2.7 - Every Window On Your Dock, Search In Settings &amp; Dark Glass! 🪟🔍</h2>
-
-        <h3>✨ What's New</h3>
-        <ul>
-            <li><strong>Show Windows Separately:</strong> Right-click an app on your dock (or open Manager › Items) and turn on "Show Windows Separately". Each open window of that app gets its own dock item right after it (up to 10, including windows on other Spaces). Click one to bring that exact window to the front, minimized windows show dimmed, and right-click a window item to close it. Works in Native Dock Copy and Running Apps sections too!</li>
-            <li><strong>Search in Settings:</strong> A search field now sits at the top of the Settings sidebar. Type what you're looking for in your own words ("hide dock", "make the icons bigger") and Settings jumps to the right page, scrolls to the setting and highlights it!</li>
-            <li><strong>Liquid Glass tone:</strong> Pick Clear, Light, Dark or Automatic under Style › Liquid Glass. Dark is new, and Automatic follows macOS Light and Dark mode live. "Dark glass" is now called Clear and looks the same, and new docks start on Automatic!</li>
-            <li><strong>Docks go back when a Focus ends:</strong> Turn on Restore Docks When Focus Ends in Settings › Behavior › Focus Filters, and when a Focus turns off, the docks its ExtraDock filter showed or hid go back the way they were. A dock you changed by hand stays the way you left it!</li>
-            <li><strong>Drag a file onto a running app:</strong> Rest a dragged file on a running app's dock icon and the app comes forward with its windows, so you can drop the file right where you want it!</li>
-            <li><strong>Clock date color:</strong> The date on the Clock widget now follows your Text color, so it stays easy to read on a dark wallpaper. Want a different color? Pick one with the new Date color setting!</li>
-            <li><strong>Bluetooth charging:</strong> The Bluetooth Battery widget shows a green bolt while a Magic Keyboard, Mouse or Trackpad is charging!</li>
-        </ul>
-
-        <h3>🚀 Improvements</h3>
-        <ul>
-            <li><strong>Settings opens pages instantly:</strong> Every page shows at once, and changing a setting no longer makes your docks and widgets redraw. Closing Settings gives the memory back!</li>
-            <li><strong>Smoother docks:</strong> Adding or removing apps, window items and running apps is lighter, and the dock never shifts while it animates!</li>
-            <li><strong>Quicker launch:</strong> The Launch at Login and DockFlow connection checks no longer hold up ExtraDock at launch or while you work!</li>
-            <li><strong>TamaDocky goes easy on your Mac:</strong> An idle pet uses far less CPU, and it pauses while it's covered, the screen is locked or the display sleeps!</li>
-            <li><strong>Widgets stay put while you change a dock:</strong> Resizing or renaming a dock no longer restarts widgets such as the File Shelf and the System Trash!</li>
-            <li><strong>Dock tabs make room for previews:</strong> With dock tabs set to "On hover", the tab strip steps aside while a window preview is open!</li>
-            <li><strong>One icon per copy:</strong> Apps that run more than one copy at a time (like Wormhole) now show a dock icon for each copy, with its window title!</li>
-            <li><strong>Trash empties right away:</strong> After you empty items you deleted from iCloud Drive, the Trash on your dock shows empty within seconds, even without Full Disk Access!</li>
-            <li><strong>GIF widget follows your file:</strong> The GIF widget picks up your edits to the file you chose. If you added a GIF widget in 5.2.6, choose its GIF once more so it can follow the file!</li>
-        </ul>
-
-        <h3>🐛 Bug Fixes</h3>
-        <ul>
-            <li><strong>TamaDocky stays awake:</strong> A pet on a dock that collapses and expands no longer turns gray and stops responding!</li>
-            <li><strong>Windows open on your desktop:</strong> With several desktops, Settings, the Manager, the activation window and widget windows such as File Shelf and Trash open on the desktop you're on!</li>
-            <li><strong>Shift-click stays on your desktop:</strong> Shift-clicking an app to bring it to this screen never switches you to another desktop. If its window is on a desktop you're not looking at, ExtraDock beeps and leaves you where you are!</li>
-            <li><strong>Reserve Dock Space and dragged windows:</strong> With Active on Drag off, a window you're holding is no longer moved mid-drag. It's moved out of the dock area after you let go!</li>
-            <li><strong>System Trash widget:</strong> It keeps its icon while you resize the dock, "Allow Finder Access…" only appears while access is missing, and Widget Settings… and Remove Widget are back in its menu!</li>
-            <li><strong>Settings window buttons:</strong> The window buttons no longer crowd the top-left corner on macOS Tahoe!</li>
-        </ul>
-
-        <h3>🚀 What's Next?</h3>
-        <p>We're always working on making ExtraDock more powerful and intuitive! More features and improvements are on the way based on your feedback!</p>
-
-        <p style="margin-top: 20px;"><em>Thank you for being part of the ExtraDock community! Your feedback drives every improvement we make.</em></p>
-            ]]></description>
-
-            <enclosure url="https://github.com/AppitStudio/extra-dock5-updates/releases/download/v5.2.7/ExtraDock.dmg" length="52784342" type="application/octet-stream" sparkle:edSignature="0abR3w1eZaqb+OqyNcHuNSjcqIPIeYESopSjWXIGw/8KFcSb7txuFu78TQLAky4XRNQE8XW5sG72xfcfb3ByAw=="/>
+            <enclosure url="https://github.com/AppitStudio/extra-dock5-updates/releases/download/v5.2.8/ExtraDock.dmg" length="54377957" type="application/octet-stream" sparkle:edSignature="ejXFPP+nW0yMbG8yaKOef+teTllCppk/MsPXqmqqlDNS4FYiDf9jGt15JUktlP51uRDQo4ORbZYL7QZY6THoCA=="/>
         </item>
     </channel>
 </rss>
