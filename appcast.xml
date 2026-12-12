@@ -3,58 +3,64 @@
     <channel>
         <title>ExtraDock</title>
         <item>
-            <title>5.2.9-beta.4</title>
+            <title>5.2.9-beta.5</title>
             <sparkle:channel>beta</sparkle:channel>
-            <pubDate>Fri, 11 Dec 2026 14:21:52 +0200</pubDate>
-            <sparkle:version>121</sparkle:version>
-            <sparkle:shortVersionString>5.2.9-beta.4</sparkle:shortVersionString>
+            <pubDate>Sat, 12 Dec 2026 13:20:18 +0200</pubDate>
+            <sparkle:version>122</sparkle:version>
+            <sparkle:shortVersionString>5.2.9-beta.5</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:fullReleaseNotesLink>
                 https://appitstudio.github.io/extra-dock5-updates/release-notes.html</sparkle:fullReleaseNotesLink>
             <description><![CDATA[
-                        <h2>ExtraDock 5.2.9 Beta 4 - Now Playing! 🎵</h2>
+                                <h2>ExtraDock 5.2.9 Beta 5 - Now Playing, Fixed! 🎵</h2>
 
-                                        <h3>✨ New In Beta 4</h3>
-                                        <ul>
-                                            <li><strong>Now Playing widgets, free for everyone:</strong> See what's playing and control it right from your dock. Add Now Playing, Now Playing Mini, Now Playing Bar or YouTube Video from the Widgets Library. They work with Music, Spotify, your browser and other players, and when several play at once, Now Playing shows a row for each one!</li>
-                                        </ul>
+                                                <h3>🛠️ Fixed In Beta 5</h3>
+                                                <ul>
+                                                    <li><strong>Now Playing buttons:</strong> Clicking play, pause or skip in a Now Playing widget no longer makes ExtraDock quit unexpectedly!</li>
+                                                </ul>
 
-                                        <h3>✨ New In Beta 3</h3>
-                                        <ul>
-                                            <li><strong>Pixel Dissolve window effect:</strong> Pick it in Settings › Behavior › Window Effects for closing or minimizing windows. The window breaks into little squares in its own colors that drift up and to the right. With Reduce Motion on, windows simply fade!</li>
-                                        </ul>
+                                                <h3>✨ New In Beta 4</h3>
+                                                <ul>
+                                                    <li><strong>Now Playing widgets, free for everyone:</strong> See what's playing and control it right from your dock. Add Now Playing, Now Playing Mini, Now Playing Bar or YouTube Video from the Widgets Library. They work with Music, Spotify, your browser and other players, and when several play at once, Now Playing shows a row for each one!</li>
+                                                </ul>
 
-                                        <h3>✨ New In Beta 2</h3>
-                                        <ul>
-                                            <li><strong>ExtraDock in your language:</strong> ExtraDock now speaks German, Spanish, Japanese, Dutch, Hungarian and Chinese (Simplified), widgets included. It follows your Mac's language, or pick one just for ExtraDock in System Settings › General › Language &amp; Region › Applications. A few of the newest settings are still in English for now!</li>
-                                            <li><strong>3D Cube hover effect:</strong> Style › Hover Effect is now one picker: None, Magnify or 3D Cube. With 3D Cube, each icon turns once like a cube when your pointer reaches it!</li>
-                                            <li><strong>Four new dock effects:</strong> Rain, Petals, Fireflies and Aquarium join Snow, Rays and Fireworks, with their own colors on light, dark and see-through docks. Effects also stay smooth and in place while you hover the dock!</li>
-                                            <li><strong>Touch Mode per dock:</strong> Each dock has its own Touch Mode choice (Default, On or Off), handy when an iPad Sidecar touch screen makes every display count as a touch screen!</li>
-                                            <li><strong>Glow strength:</strong> The Glow running indicator is a soft halo shaped like the icon, with Subtle, Standard or Strong per dock!</li>
-                                            <li><strong>Icon Library for widgets:</strong> Link, Finder, App Stack and Folder Stack widgets can use an icon you imported into the Icon Library!</li>
-                                            <li><strong>Bluetooth Battery widget:</strong> Mice and keyboards on a 2.4 GHz receiver (Logitech Bolt and Unifying, Keychron Ultra-Link) show their battery too!</li>
-                                        </ul>
+                                                <h3>✨ New In Beta 3</h3>
+                                                <ul>
+                                                    <li><strong>Pixel Dissolve window effect:</strong> Pick it in Settings › Behavior › Window Effects for closing or minimizing windows. The window breaks into little squares in its own colors that drift up and to the right. With Reduce Motion on, windows simply fade!</li>
+                                                </ul>
 
-                                        <h3>🛠️ Fixed In Beta 2</h3>
-                                        <ul>
-                                            <li><strong>Turning Bluetooth off:</strong> Quick Toggles asks before turning Bluetooth off, so a stray click can't disconnect your Bluetooth keyboard and mouse. Choose Don't Ask Again, or switch it in Configure Quick Toggles!</li>
-                                            <li><strong>Auto-hide docks:</strong> Trash, Recent Files, Dropbox, File Shelf and Wallpaper windows stay open and keep working when the dock hides, and a Dropbox upload finishes in the background!</li>
-                                            <li><strong>Icon Library:</strong> Icons you import stay in the library after ExtraDock restarts!</li>
-                                            <li><strong>Link widget:</strong> With Icon source set to Custom icon (file), the Choose… button shows right under it!</li>
-                                            <li><strong>Running dots:</strong> The dot sits midway between the dock's edge and the icon, so it no longer hugs the edge on a vertical dock!</li>
-                                        </ul>
+                                                <h3>✨ New In Beta 2</h3>
+                                                <ul>
+                                                    <li><strong>ExtraDock in your language:</strong> ExtraDock now speaks German, Spanish, Japanese, Dutch, Hungarian and Chinese (Simplified), widgets included. It follows your Mac's language, or pick one just for ExtraDock in System Settings › General › Language &amp; Region › Applications. A few of the newest settings are still in English for now!</li>
+                                                    <li><strong>3D Cube hover effect:</strong> Style › Hover Effect is now one picker: None, Magnify or 3D Cube. With 3D Cube, each icon turns once like a cube when your pointer reaches it!</li>
+                                                    <li><strong>Four new dock effects:</strong> Rain, Petals, Fireflies and Aquarium join Snow, Rays and Fireworks, with their own colors on light, dark and see-through docks. Effects also stay smooth and in place while you hover the dock!</li>
+                                                    <li><strong>Touch Mode per dock:</strong> Each dock has its own Touch Mode choice (Default, On or Off), handy when an iPad Sidecar touch screen makes every display count as a touch screen!</li>
+                                                    <li><strong>Glow strength:</strong> The Glow running indicator is a soft halo shaped like the icon, with Subtle, Standard or Strong per dock!</li>
+                                                    <li><strong>Icon Library for widgets:</strong> Link, Finder, App Stack and Folder Stack widgets can use an icon you imported into the Icon Library!</li>
+                                                    <li><strong>Bluetooth Battery widget:</strong> Mice and keyboards on a 2.4 GHz receiver (Logitech Bolt and Unifying, Keychron Ultra-Link) show their battery too!</li>
+                                                </ul>
 
-                                        <h3>🛠️ Fixed In Beta 1</h3>
-                                        <ul>
-                                            <li><strong>Microphone Mute widget (Appit Pro):</strong> The widget no longer keeps the microphone open while your dock is showing, so your Mac can go to sleep on time. Choose Check Microphone Level to see the level for 8 seconds, then the microphone closes again!</li>
-                                        </ul>
+                                                <h3>🛠️ Fixed In Beta 2</h3>
+                                                <ul>
+                                                    <li><strong>Turning Bluetooth off:</strong> Quick Toggles asks before turning Bluetooth off, so a stray click can't disconnect your Bluetooth keyboard and mouse. Choose Don't Ask Again, or switch it in Configure Quick Toggles!</li>
+                                                    <li><strong>Auto-hide docks:</strong> Trash, Recent Files, Dropbox, File Shelf and Wallpaper windows stay open and keep working when the dock hides, and a Dropbox upload finishes in the background!</li>
+                                                    <li><strong>Icon Library:</strong> Icons you import stay in the library after ExtraDock restarts!</li>
+                                                    <li><strong>Link widget:</strong> With Icon source set to Custom icon (file), the Choose… button shows right under it!</li>
+                                                    <li><strong>Running dots:</strong> The dot sits midway between the dock's edge and the icon, so it no longer hugs the edge on a vertical dock!</li>
+                                                </ul>
 
-                                        <h3>📦 Also includes everything in 5.2.8</h3>
+                                                <h3>🛠️ Fixed In Beta 1</h3>
+                                                <ul>
+                                                    <li><strong>Microphone Mute widget (Appit Pro):</strong> The widget no longer keeps the microphone open while your dock is showing, so your Mac can go to sleep on time. Choose Check Microphone Level to see the level for 8 seconds, then the microphone closes again!</li>
+                                                </ul>
+
+                                                <h3>📦 Also includes everything in 5.2.8</h3>
+
 
 
             ]]></description>
 
-            <enclosure url="https://github.com/AppitStudio/extra-dock5-updates/releases/download/v5.2.9-beta.4/ExtraDock.dmg" length="56008503" type="application/octet-stream" sparkle:edSignature="Zl6MpaiQ35jw2bt8Nl7o/UuJ9z/srNiVhb9C7VLWeGmmGj6Z0qZvX1RZTKCc1/oh4mhc4fIDCQX35deib1o3Bw=="/>
+            <enclosure url="https://github.com/AppitStudio/extra-dock5-updates/releases/download/v5.2.9-beta.5/ExtraDock.dmg" length="55946548" type="application/octet-stream" sparkle:edSignature="Dt3QQ4nyiTeeuJnafU5TUem7F/uUGhfHL77sRNQrIpJ2cEa16tbs3Gq3veSGzWPhS+kkp0dt38SjFnAQAcK9Dg=="/>
         </item>
         <item>
             <title>5.2.8</title>
