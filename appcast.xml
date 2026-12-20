@@ -3,6 +3,40 @@
     <channel>
         <title>ExtraDock</title>
         <item>
+            <title>5.2.10-beta.1</title>
+            <sparkle:channel>beta</sparkle:channel>
+            <pubDate>Sun, 20 Dec 2026 12:37:58 +0200</pubDate>
+            <sparkle:version>125</sparkle:version>
+            <sparkle:shortVersionString>5.2.10-beta.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:fullReleaseNotesLink>
+                https://appitstudio.github.io/extra-dock5-updates/release-notes.html</sparkle:fullReleaseNotesLink>
+            <description><![CDATA[
+                        <h2>ExtraDock 5.2.10 Beta 1 - Task Manager, Start Menu &amp; Your Own Icons! 🪟🎨</h2>
+                        <h3>✨ New In Beta 1</h3>
+                        <ul>
+                        <li><strong>Task Manager widget (free):</strong> See which apps use the most CPU, memory, disk and energy, with live CPU and memory bars right on the dock tile. Press Control-Shift-Escape in any app to open it, and quit a stuck app with End task (hold Option for Force Quit). Add it from the Widgets Library under System!</li>
+                        <li><strong>Start and Show Desktop widgets (free):</strong> Start opens a Start menu with your pinned apps, every app from A to Z with search, recent files, folders, System Settings, Lock and Sleep. Show Desktop hides every app so you can see your desktop, and the next click brings them back!</li>
+                        <li><strong>Taskbar:</strong> Coming from Windows? Pick Taskbar when you set up ExtraDock, or choose New Taskbar from the + menu in the Manager, for a full-width bottom dock with Start, your running apps, a clock and Show Desktop!</li>
+                        <li><strong>Icon packs:</strong> Give an app one custom icon that shows in every dock. In Settings › Icon Library, choose Import Icon Folder… and pick a folder of icons named after your apps. You review the matches before anything changes, and Reset All App Icons… brings the originals back!</li>
+                        <li><strong>Dividers in Live Dock and Running Apps:</strong> Right-click an app, then choose Options › Add Divider to the Right. The divider moves with the app when you reorder it!</li>
+                        <li><strong>Now Playing carousel:</strong> With several players, the large Now Playing widget shows one full player at a time. Scroll with your mouse wheel or swipe on your trackpad to move between them, or click the dots. Music and Spotify get their own volume slider!</li>
+                        <li><strong>ExtraDock in full-screen apps:</strong> When ExtraDock hides the macOS Dock, Settings › General offers Use ExtraDock in Full-Screen Apps. One click moves the hidden macOS Dock to the side and brings your docks up at the screen edge in full-screen apps!</li>
+                        <li><strong>Second copies of an app:</strong> A second copy of an app you pinned, like a second account of the same app, now gets its own icon, just like in the macOS Dock!</li>
+                        </ul>
+                        <h3>🛠️ Fixed In Beta 1</h3>
+                        <ul>
+                        <li><strong>Change Icon… on Live Dock, Running Apps and Space icons:</strong> Picking a new icon there did nothing. Now it changes that app's icon in every dock, with Revert to go back!</li>
+                        <li><strong>Subfolders menu:</strong> Subfolders no longer disappears from a folder's right-click menu when you move your pointer, and on a top dock it sits next to Open and Reveal in Finder!</li>
+                        <li><strong>System Settings badge:</strong> ExtraDock shows a badge on System Settings only when the macOS Dock does!</li>
+                        <li><strong>Top Apps CPU:</strong> Top Apps now shows real CPU use. Before, busy apps showed far too little on Macs with Apple silicon!</li>
+                        </ul>
+                        <h3>📦 Also includes everything in 5.2.9</h3>
+            ]]></description>
+
+            <enclosure url="https://github.com/AppitStudio/extra-dock5-updates/releases/download/v5.2.10-beta.1/ExtraDock.dmg" length="57533078" type="application/octet-stream" sparkle:edSignature="qbImXpg03Vzgft2pJIfwFnbtOz0ZykzZxsq2D98oARCa4N59dh2J7pkcgQkH2JSbYkyQhifB2j7bLwvlpLSlCQ=="/>
+        </item>
+        <item>
             <title>5.2.9</title>
             <pubDate>Sun, 13 Dec 2026 19:58:42 +0200</pubDate>
             <sparkle:version>124</sparkle:version>
