@@ -3,63 +3,73 @@
     <channel>
         <title>ExtraDock</title>
         <item>
-            <title>5.2.11-beta.2</title>
+            <title>5.2.11-beta.3</title>
             <sparkle:channel>beta</sparkle:channel>
-            <pubDate>Thu, 31 Dec 2026 12:37:42 +0200</pubDate>
-            <sparkle:version>130</sparkle:version>
-            <sparkle:shortVersionString>5.2.11-beta.2</sparkle:shortVersionString>
+            <pubDate>Fri, 01 Jan 2027 22:50:05 +0200</pubDate>
+            <sparkle:version>131</sparkle:version>
+            <sparkle:shortVersionString>5.2.11-beta.3</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:fullReleaseNotesLink>
                 https://appitstudio.github.io/extra-dock5-updates/release-notes.html</sparkle:fullReleaseNotesLink>
             <description><![CDATA[
-        <h2>ExtraDock 5.2.11 Beta 2 - App Stacks, Your Way! 🗂️✨</h2>
-        <h3>✨ New in Beta 2</h3>
-        <ul>
-        <li><strong>Rearrange an App Stack:</strong> Drag the items in an open App Stack into the order you want. The others make room as you drag, and the order is saved when you let go!</li>
-        <li><strong>Icon size for App Stacks:</strong> Pick a size from Small to Largest, or keep Automatic. Open the stack and click the grid icon at the top, or use the widget's settings!</li>
-        <li><strong>Folders in an App Stack open in Finder:</strong> Set Clicking a folder to Open in Finder in Settings › Behavior, and folders inside your stacks follow it too!</li>
-        <li><strong>Open with one click:</strong> Turn on Open items with a single click right from the open stack's grid icon!</li>
-        </ul>
-        <h3>🔄 Changed in Beta 2</h3>
-        <ul>
-        <li><strong>Dragging over a folder in an App Stack:</strong> A plain drag now only rearranges, so a file can't slip into a folder by accident. To put it in the folder, hold Command to move it or Option to copy it!</li>
-        </ul>
-        <h3>✨ New in Beta 1</h3>
-        <ul>
-        <li><strong>Microphone widget (free):</strong> One click mutes every microphone on your Mac, whichever one an app uses, and the next click brings them back. You can give it a keyboard shortcut in the widget's settings!</li>
-        <li><strong>Mute Sound widget (free):</strong> Mute and unmute your Mac's sound with one click or your own shortcut. It follows the mute key too!</li>
-        <li><strong>Swipe to switch tabs:</strong> Swipe left or right over a dock with tabs to go to the next or previous tab. It's on by default, and you can turn it off in Settings › Behavior › Gestures!</li>
-        <li><strong>Open Recent:</strong> Right-click a running app to open one of its recent files!</li>
-        <li><strong>Running apps as one stack:</strong> Many open apps? Turn on Show as one stack in the Running Apps settings to keep them all in one icon that opens in a popup!</li>
-        <li><strong>Hide from Dock:</strong> Right-click an app, file or folder and choose Options › Hide from Dock. A hidden app stays hidden while it runs too. The eye in the Manager brings it back!</li>
-        <li><strong>Reveal from the whole screen edge:</strong> Bring back a hidden dock from anywhere along its screen edge. Turn it on for each dock in Manager › Behavior!</li>
-        <li><strong>Gap between windows and docks:</strong> With Reserve Dock Space on, choose how much space stays free between your windows and your docks, in Settings › Behavior!</li>
-        <li><strong>Label on a folded notch:</strong> Show the dock's name, a symbol or your own image on a folded notch, so you can tell your docks apart. Find it in Style › Notch › Pill label!</li>
-        <li><strong>Drop onto an App Stack:</strong> In Edit Mode, drag an app, file or folder onto the middle of an App Stack's icon to put it in!</li>
-        <li><strong>Add Spacer:</strong> Right-click an item and choose Options › Add Spacer to the Right, or Add Spacer Below on a side dock!</li>
-        <li><strong>Each app's own Dock menu items (Beta):</strong> See extras like New Private Window in ExtraDock's right-click menu. Off by default, in Settings › Behavior › Right-Click Menus. It needs Accessibility access!</li>
-        <li><strong>Dark Calendar icon:</strong> The live Calendar icon turns dark when your macOS icon style is Dark!</li>
-        </ul>
-        <h3>🛠️ Fixed in Beta 1</h3>
-        <ul>
-        <li><strong>Docks after you log in:</strong> With the macOS Dock hidden, a bottom dock no longer sits too high after login. If ExtraDock opens at login, the macOS Dock now stays hidden when you log out or restart!</li>
-        <li><strong>Badges on macOS 27:</strong> Badge numbers on a Liquid Glass dock no longer fade over light icons!</li>
-        <li><strong>Edit Mode:</strong> The item you drag stays whole outside the dock, widgets show their own symbol instead of a question mark, and an item you hold outside the dock for a moment can be dropped again!</li>
-        <li><strong>Docks after an update:</strong> A short license server problem right after an update no longer hides your docks!</li>
-        <li><strong>Item names:</strong> An icon's name no longer covers its open popup!</li>
-        </ul>
-        <h3>🧪 Please test</h3>
-        <ul>
-        <li><strong>App Stacks:</strong> Drag items around, also in a big stack that scrolls. Hold Command or Option and drop a file you can spare onto a folder in the stack, then check that it was moved or copied!</li>
-        <li><strong>Microphone:</strong> Start a recording or a call, click the widget and check that nothing is heard. Try your built-in, USB and Bluetooth microphones. If anything is still heard while the widget says muted, tell us right away!</li>
-        <li><strong>Login:</strong> Hide the macOS Dock, turn on open at login, then log out and back in. Bottom docks should sit at the screen edge!</li>
-        <li><strong>Tab swipes:</strong> Try them with a trackpad and a Magic Mouse!</li>
-        <li><strong>Edit Mode:</strong> Drag apps and widgets around, onto App Stacks and out of the dock!</li>
-        </ul>
-        <h3>📦 Also includes everything in 5.2.10</h3>
+                <h2>ExtraDock 5.2.11 Beta 3 - One Desktop at a Time! 🖥️✨</h2>
+                <h3>🛠️ Fixed in Beta 3</h3>
+                <ul>
+                <li><strong>Overlapping menu bars:</strong> Clicking an app on another desktop no longer leaves the old desktop on screen, with two menu bars on top of each other!</li>
+                </ul>
+                <h3>🔄 Changed in Beta 3</h3>
+                <ul>
+                <li><strong>Switching desktops from the dock:</strong> You now see the normal macOS slide to the other desktop instead of an instant jump. Click another app during the slide and it opens right after!</li>
+                </ul>
+                <h3>✨ New in Beta 2</h3>
+                <ul>
+                <li><strong>Rearrange an App Stack:</strong> Drag the items in an open App Stack into the order you want. The others make room as you drag, and the order is saved when you let go!</li>
+                <li><strong>Icon size for App Stacks:</strong> Pick a size from Small to Largest, or keep Automatic. Open the stack and click the grid icon at the top, or use the widget's settings!</li>
+                <li><strong>Folders in an App Stack open in Finder:</strong> Set Clicking a folder to Open in Finder in Settings › Behavior, and folders inside your stacks follow it too!</li>
+                <li><strong>Open with one click:</strong> Turn on Open items with a single click right from the open stack's grid icon!</li>
+                </ul>
+                <h3>🔄 Changed in Beta 2</h3>
+                <ul>
+                <li><strong>Dragging over a folder in an App Stack:</strong> A plain drag now only rearranges, so a file can't slip into a folder by accident. To put it in the folder, hold Command to move it or Option to copy it!</li>
+                </ul>
+                <h3>✨ New in Beta 1</h3>
+                <ul>
+                <li><strong>Microphone widget (free):</strong> One click mutes every microphone on your Mac, whichever one an app uses, and the next click brings them back. You can give it a keyboard shortcut in the widget's settings!</li>
+                <li><strong>Mute Sound widget (free):</strong> Mute and unmute your Mac's sound with one click or your own shortcut. It follows the mute key too!</li>
+                <li><strong>Swipe to switch tabs:</strong> Swipe left or right over a dock with tabs to go to the next or previous tab. It's on by default, and you can turn it off in Settings › Behavior › Gestures!</li>
+                <li><strong>Open Recent:</strong> Right-click a running app to open one of its recent files!</li>
+                <li><strong>Running apps as one stack:</strong> Many open apps? Turn on Show as one stack in the Running Apps settings to keep them all in one icon that opens in a popup!</li>
+                <li><strong>Hide from Dock:</strong> Right-click an app, file or folder and choose Options › Hide from Dock. A hidden app stays hidden while it runs too. The eye in the Manager brings it back!</li>
+                <li><strong>Reveal from the whole screen edge:</strong> Bring back a hidden dock from anywhere along its screen edge. Turn it on for each dock in Manager › Behavior!</li>
+                <li><strong>Gap between windows and docks:</strong> With Reserve Dock Space on, choose how much space stays free between your windows and your docks, in Settings › Behavior!</li>
+                <li><strong>Label on a folded notch:</strong> Show the dock's name, a symbol or your own image on a folded notch, so you can tell your docks apart. Find it in Style › Notch › Pill label!</li>
+                <li><strong>Drop onto an App Stack:</strong> In Edit Mode, drag an app, file or folder onto the middle of an App Stack's icon to put it in!</li>
+                <li><strong>Add Spacer:</strong> Right-click an item and choose Options › Add Spacer to the Right, or Add Spacer Below on a side dock!</li>
+                <li><strong>Each app's own Dock menu items (Beta):</strong> See extras like New Private Window in ExtraDock's right-click menu. Off by default, in Settings › Behavior › Right-Click Menus. It needs Accessibility access!</li>
+                <li><strong>Dark Calendar icon:</strong> The live Calendar icon turns dark when your macOS icon style is Dark!</li>
+                </ul>
+                <h3>🛠️ Fixed in Beta 1</h3>
+                <ul>
+                <li><strong>Docks after you log in:</strong> With the macOS Dock hidden, a bottom dock no longer sits too high after login. If ExtraDock opens at login, the macOS Dock now stays hidden when you log out or restart!</li>
+                <li><strong>Badges on macOS 27:</strong> Badge numbers on a Liquid Glass dock no longer fade over light icons!</li>
+                <li><strong>Edit Mode:</strong> The item you drag stays whole outside the dock, widgets show their own symbol instead of a question mark, and an item you hold outside the dock for a moment can be dropped again!</li>
+                <li><strong>Docks after an update:</strong> A short license server problem right after an update no longer hides your docks!</li>
+                <li><strong>Item names:</strong> An icon's name no longer covers its open popup!</li>
+                </ul>
+                <h3>🧪 Please test</h3>
+                <ul>
+                <li><strong>Apps on other desktops:</strong> Click apps whose windows are on another desktop, minimized or in full screen. You should land on the right desktop with the right window in front. Extra thanks if you use more than one display!</li>
+                <li><strong>App Stacks:</strong> Drag items around, also in a big stack that scrolls. Hold Command or Option and drop a file you can spare onto a folder in the stack, then check that it was moved or copied!</li>
+                <li><strong>Microphone:</strong> Start a recording or a call, click the widget and check that nothing is heard. Try your built-in, USB and Bluetooth microphones. If anything is still heard while the widget says muted, tell us right away!</li>
+                <li><strong>Login:</strong> Hide the macOS Dock, turn on open at login, then log out and back in. Bottom docks should sit at the screen edge!</li>
+                <li><strong>Tab swipes:</strong> Try them with a trackpad and a Magic Mouse!</li>
+                <li><strong>Edit Mode:</strong> Drag apps and widgets around, onto App Stacks and out of the dock!</li>
+                </ul>
+                <h3>📦 Also includes everything in 5.2.10</h3>
+
             ]]></description>
 
-            <enclosure url="https://github.com/AppitStudio/extra-dock5-updates/releases/download/v5.2.11-beta.2/ExtraDock.dmg" length="58769157" type="application/octet-stream" sparkle:edSignature="gKvGPJ/vrEzmIbq/vwOc8ZTZgGd73aV4q6JKzOJpNfconlUSvcr3wsE2wy3oQYs49xGEBVYuOgEg4P+LF2mdBA=="/>
+            <enclosure url="https://github.com/AppitStudio/extra-dock5-updates/releases/download/v5.2.11-beta.3/ExtraDock.dmg" length="58801966" type="application/octet-stream" sparkle:edSignature="j4ZO4zFCcsjJvTMVDKxRDpFt6lGX/4yMd9gR/PN93szef8XyD9KLefPayKJvmoZPsV/nKnfr1tXY31xh2gmnAA=="/>
         </item>
         <item>
             <title>5.2.10</title>
